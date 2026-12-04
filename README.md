@@ -43,6 +43,7 @@ Both models are trained and evaluated under the same Pointcept protocol on nuSce
 ![Qualitative LiDAR segmentation results on scannet200](assert/result_1.png)
 
 
+Qualitative semantic segmentation comparisons on ScanNet200 indoor scenes, rendered with the official ScanNet200 color palette. Compared with the Point Transformer V3 baseline, the proposed method achieves improved fine-grained semantic discrimination (e.g., for small objects and complex boundaries) and better preserves structural integrity.
 
 
 
