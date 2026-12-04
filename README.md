@@ -34,7 +34,7 @@ Both models are trained and evaluated under the same Pointcept protocol on nuSce
 ## Data and experimental setup
 
 - **Datasets.** [ScanNet200](https://www.scan-net.org/) and [nuScenes-lidarseg](https://www.nuscenes.org/).
-assert/scannet200_wordcloud_1.png
+scannet200 data distribution
 ![scannet head ](assert/scannet200_wordcloud_1.png)
 ![scannet head ](assert/single_dataset_histogram.jpg)
 ## Visualization Result
@@ -44,4 +44,3 @@ assert/scannet200_wordcloud_1.png
 
 
 
-This is the experimental log, where you can view my results. I will release the code promptly once the paper is accepted.
