@@ -38,7 +38,7 @@ assert/scannet200_wordcloud_1.png
 ![scannet head ](assert/scannet200_wordcloud_1.png)
 ![scannet head ](assert/single_dataset_histogram.jpg)
 ## Visualization
-![Qualitative LiDAR segmentation results on scannet200](assets/result.png)
+![Qualitative LiDAR segmentation results on scannet200](assets/result_1.png)
 
 
 
