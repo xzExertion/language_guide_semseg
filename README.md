@@ -34,9 +34,11 @@ Both models are trained and evaluated under the same Pointcept protocol on nuSce
 ## Data and experimental setup
 
 - **Datasets.** [ScanNet200](https://www.scan-net.org/) and [nuScenes-lidarseg](https://www.nuscenes.org/).
-scannet200 data distribution
 ![scannet head ](assert/scannet200_wordcloud_1.png)
 ![scannet head ](assert/single_dataset_histogram.jpg)
+
+# Class distribution of the 200 semantic categories in ScanNet200. Top: Per-class sample frequency illustrating the pronounced long-tailed imbalance across training observations. Bottom: Word cloud of the 200 categories colored according to the official Head (66), Common (68), and Tail (66) split. The scarcity of training observations for tail categories motivates incorporating category-level semantic priors to supplement geometric point features.
+
 ## Visualization Result
 ![Qualitative LiDAR segmentation results on scannet200](assert/result_1.png)
 
