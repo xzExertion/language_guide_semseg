@@ -37,7 +37,7 @@ Both models are trained and evaluated under the same Pointcept protocol on nuSce
 assert/scannet200_wordcloud_1.png
 ![scannet head ](assert/scannet200_wordcloud_1.png)
 ![scannet head ](assert/single_dataset_histogram.jpg)
-## Visualization
+## Visualization Result
 ![Qualitative LiDAR segmentation results on scannet200](assert/result_1.png)
 
 
