@@ -5,6 +5,7 @@
 This framework uses language-derived category prototypes to refine point cloud features for long-tailed semantic segmentation. It builds on Point Transformer V3 (PTv3) and is evaluated on indoor ScanNet200 scenes and outdoor nuScenes-lidarseg scans.
 
 ## Method
+![overall architeture](assert/main_image_1.png)
 
 - **Category-adaptive semantic prototypes.** A frozen CLIP ViT-B/16 text encoder embeds frequency-specific prompt sets. Head and common classes use base prompts, while tail-class prompts emphasize 3D structure, geometry, or scanning context. Prompt embeddings are averaged and normalized to obtain one cached prototype per class.
 - **Category-Aware Language-Guided Cross-Attention (CLGCA).** The module runs between the final PTv3 decoder stage and the linear segmentation head. Category prototypes query geometric features to refine voxel representations.
@@ -33,13 +34,11 @@ Both models are trained and evaluated under the same Pointcept protocol on nuSce
 ## Data and experimental setup
 
 - **Datasets.** [ScanNet200](https://www.scan-net.org/) and [nuScenes-lidarseg](https://www.nuscenes.org/).
-
-
+assert/scannet200_wordcloud_1.png
+![scannet head ](assert/scannet200_wordcloud_1.png)
+![scannet head ](assert/single_dataset_histogram.jpg)
 ## Visualization
-
-![Qualitative point cloud segmentation results on ScanNet200](assets/scannet200_qualitative.png)
-
-![Qualitative LiDAR segmentation results on nuScenes-lidarseg](assets/nuscenes_lidarseg_qualitative.png)
+![Qualitative LiDAR segmentation results on scannet200](assets/result.png)
 
 
 
